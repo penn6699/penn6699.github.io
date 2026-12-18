@@ -1,6 +1,6 @@
 # Linux的Tmux会话
 
-Tmux是一个终端复用器（terminal multiplexer），属于常用的[开发工具](https://so.csdn.net/so/search?q=%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7&spm=1001.2101.3001.7020)，学会了之后可以大大的提高工作效率。
+Tmux是一个终端复用器（terminal multiplexer），属于常用的开发工具，学会了之后可以大大的提高工作效率。
 
 ## 会话与进程
 
