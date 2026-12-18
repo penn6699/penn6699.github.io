@@ -10,7 +10,7 @@ export default defineConfig({
   },
   srcDir: 'src',
   base: '/',
-  // title: '码上无界',
+  // title: '无界小筑',
   head: [
     ['link', { rel: 'icon', href: '/logo.png' }]
     // [

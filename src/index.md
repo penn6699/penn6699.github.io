@@ -3,10 +3,12 @@
 layout: home
 
 hero:
-  name: "码上无界"
+  name: "Web全栈开发工程师"
   text: ""
   tagline: "笃行致远"
-  
+  image:
+    src: /dd18fec891882-03_200_01.png
+    alt: VitePress
 
 
 features:

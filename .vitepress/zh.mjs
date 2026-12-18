@@ -4,7 +4,8 @@ import common from './common.mjs'
 export const zh = defineConfig({
   description: '一个强大的Web思维导图',
 
-  title: '码上无界',
+  //title: '无界小筑',
+  title: '',
   themeConfig: {
     ...common,
 
@@ -62,6 +63,7 @@ export const zh = defineConfig({
         { text: '短链接管理软件', link: '/zh/sample_reels/short-link' }
       ],
       '/zh/software/': [
+        { text: 'Git', link: '/zh/software/i_0003_git' },
         {
           text: '内网穿透软件',
           items: [
@@ -83,6 +85,7 @@ export const zh = defineConfig({
             
           ]
         },
+        
       ],
       '/zh/docker/': [
         { text: 'Docker', link: '/zh/docker/docker' },
